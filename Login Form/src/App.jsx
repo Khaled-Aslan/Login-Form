@@ -1,11 +1,10 @@
-
+import LoginForm from './LoginForm'
 import './index.css'
 
 function App() {
 
   return (
-    
-
+      <LoginForm />
   )
 }
 
